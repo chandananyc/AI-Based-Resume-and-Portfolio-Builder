@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume & Portfolio Builder</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>AI Resume & Portfolio Builder</h1>
+
+<h2>Generate Resume</h2>
+<form method="post" action="/generate_resume">
+    <input name="name" placeholder="Full Name" required>
+    <input name="email" placeholder="Email" required>
+    <textarea name="education" placeholder="Education"></textarea>
+    <textarea name="skills" placeholder="Skills"></textarea>
+    <textarea name="projects" placeholder="Projects"></textarea>
+    <textarea name="experience" placeholder="Experience"></textarea>
+    <input name="role" placeholder="Target Job Role">
+
+    <select name="template">
+        <option value="1">ATS Simple Template</option>
+        <option value="2">Modern Template</option>
+    </select>
+
+    <button>Generate Resume</button>
+</form>
+
+<hr>
+
+<h2>Cover Letter</h2>
+<form method="post" action="/generate_cover_letter">
+    <input name="name" placeholder="Name">
+    <input name="company" placeholder="Company">
+    <input name="role" placeholder="Role">
+    <textarea name="skills" placeholder="Skills"></textarea>
+    <button>Generate Cover Letter</button>
+</form>
+
+<hr>
+
+<h2>Portfolio</h2>
+<form method="post" action="/generate_portfolio">
+    <input name="name" placeholder="Name">
+    <textarea name="about" placeholder="About Me"></textarea>
+    <textarea name="skills" placeholder="Skills"></textarea>
+    <textarea name="projects" placeholder="Projects"></textarea>
+    <input name="contact" placeholder="Contact">
+    <button>Generate Portfolio</button>
+</form>
+
+</body>
+</html>
